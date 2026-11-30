@@ -9,7 +9,7 @@
       "2027"
     ],
     "anioActivo": "2026",
-    "generado": "2026-11-23 07:39",
+    "generado": "2026-11-30 07:32",
     "fuenteModificada": "2026-11-11 09:27",
     "totalMarcas": 7,
     "monedas": [
@@ -67,8 +67,8 @@
       "corte": {
         "fecha": "2026-11-10",
         "estado": "ok",
-        "detalle": "Corte con 13 días",
-        "dias": 13
+        "detalle": "Corte con 20 días",
+        "dias": 20
       },
       "moneda": "COP",
       "segmentos": [
@@ -315,8 +315,8 @@
       "corte": {
         "fecha": "2026-11-05",
         "estado": "ok",
-        "detalle": "Corte con 18 días",
-        "dias": 18
+        "detalle": "Corte con 25 días",
+        "dias": 25
       },
       "moneda": "COP",
       "segmentos": [
@@ -612,8 +612,8 @@
       "corte": {
         "fecha": "2026-10-22",
         "estado": "desactualizada",
-        "detalle": "Corte con 32 días (límite 30)",
-        "dias": 32
+        "detalle": "Corte con 39 días (límite 30)",
+        "dias": 39
       },
       "moneda": "USD",
       "segmentos": [
@@ -909,8 +909,8 @@
       "corte": {
         "fecha": "2026-11-11",
         "estado": "ok",
-        "detalle": "Corte con 12 días",
-        "dias": 12
+        "detalle": "Corte con 19 días",
+        "dias": 19
       },
       "moneda": "COP",
       "segmentos": [
@@ -1108,8 +1108,8 @@
       "corte": {
         "fecha": "2026-10-21",
         "estado": "desactualizada",
-        "detalle": "Corte con 33 días (límite 30)",
-        "dias": 33
+        "detalle": "Corte con 40 días (límite 30)",
+        "dias": 40
       },
       "moneda": "USD",
       "segmentos": [
@@ -1405,8 +1405,8 @@
       "corte": {
         "fecha": "2026-10-20",
         "estado": "desactualizada",
-        "detalle": "Corte con 34 días (límite 30)",
-        "dias": 34
+        "detalle": "Corte con 41 días (límite 30)",
+        "dias": 41
       },
       "moneda": "COP",
       "segmentos": [
@@ -1653,8 +1653,8 @@
       "corte": {
         "fecha": "2026-11-05",
         "estado": "ok",
-        "detalle": "Corte con 18 días",
-        "dias": 18
+        "detalle": "Corte con 25 días",
+        "dias": 25
       },
       "moneda": "COP",
       "segmentos": [
