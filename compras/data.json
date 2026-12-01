@@ -9,8 +9,8 @@
       "2027"
     ],
     "anioActivo": "2026",
-    "generado": "2026-12-01 14:16",
-    "fuenteModificada": "2026-11-11 09:27",
+    "generado": "2026-12-01 17:25",
+    "fuenteModificada": "2026-12-01 17:08",
     "totalMarcas": 7,
     "monedas": [
       "COP",
@@ -223,16 +223,16 @@
           },
           "Q3": {
             "TOTAL": {
-              "costo": null,
-              "unidades": null
+              "costo": 0,
+              "unidades": 300500.0
             },
             "ICONICO": {
-              "costo": null,
-              "unidades": null
+              "costo": 0.0,
+              "unidades": 80975.0
             },
             "MODA": {
-              "costo": null,
-              "unidades": null
+              "costo": 0.0,
+              "unidades": 219525.0
             }
           },
           "Q4": {
