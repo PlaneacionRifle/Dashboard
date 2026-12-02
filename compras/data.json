@@ -9,8 +9,8 @@
       "2027"
     ],
     "anioActivo": "2026",
-    "generado": "2026-12-01 17:25",
-    "fuenteModificada": "2026-12-01 17:08",
+    "generado": "2026-12-02 07:35",
+    "fuenteModificada": "2026-12-01 20:38",
     "totalMarcas": 7,
     "monedas": [
       "COP",
@@ -65,10 +65,10 @@
       "estado": "completo",
       "diligenciado": null,
       "corte": {
-        "fecha": "2026-11-10",
-        "estado": "ok",
-        "detalle": "Corte con 21 días",
-        "dias": 21
+        "fecha": null,
+        "estado": "invalida",
+        "detalle": "Valor no válido: número sin formato de fecha (0.051817967876684135)",
+        "dias": null
       },
       "moneda": "COP",
       "segmentos": [
@@ -79,160 +79,160 @@
         "2025": {
           "Q1": {
             "TOTAL": {
-              "costo": 13620861559.0,
-              "unidades": 389415.0
+              "costo": 13593308764.696,
+              "unidades": 389416.0
             },
             "ICONICO": {
-              "costo": 7908202383.0,
+              "costo": 7853073504.817498,
               "unidades": 229143.0
             },
             "MODA": {
-              "costo": 5712659176.0,
-              "unidades": 160272.0
+              "costo": 5740235259.8785,
+              "unidades": 160273.0
             }
           },
           "Q2": {
             "TOTAL": {
-              "costo": 17548525780.0,
+              "costo": 17516992716.88,
               "unidades": 444638.0
             },
             "ICONICO": {
-              "costo": 9073533588.0,
-              "unidades": 244342.0
+              "costo": 8967304861.4983,
+              "unidades": 243792.0
             },
             "MODA": {
-              "costo": 8474992192.0,
-              "unidades": 200296.0
+              "costo": 8549687855.381701,
+              "unidades": 200846.0
             }
           },
           "Q3": {
             "TOTAL": {
-              "costo": 19134007242.0,
-              "unidades": 528818.0
+              "costo": 19150731452.2216,
+              "unidades": 528881.0
             },
             "ICONICO": {
-              "costo": 12401366720.0,
-              "unidades": 347620.0
+              "costo": 12360204876.981699,
+              "unidades": 344657.0
             },
             "MODA": {
-              "costo": 6732640522.0,
-              "unidades": 181198.0
+              "costo": 6790526575.239901,
+              "unidades": 184224.0
             }
           },
           "Q4": {
             "TOTAL": {
-              "costo": 22073817253.0,
-              "unidades": 591000.0
+              "costo": 22374856184.345398,
+              "unidades": 589649.0
             },
             "ICONICO": {
-              "costo": 8164064524.0,
+              "costo": 8295146904.0205,
               "unidades": 228533.0
             },
             "MODA": {
-              "costo": 13909752729.0,
-              "unidades": 362467.0
+              "costo": 14079709280.3249,
+              "unidades": 361116.0
             }
           }
         },
         "2026": {
           "Q1": {
             "TOTAL": {
-              "costo": 14276872450.0,
-              "unidades": 372630.0
+              "costo": 14529033350.9999,
+              "unidades": 369141.0
             },
             "ICONICO": {
-              "costo": 5925113388.0,
-              "unidades": 164018.0
+              "costo": 5834064972.2805,
+              "unidades": 161987.0
             },
             "MODA": {
-              "costo": 8351759062.0,
-              "unidades": 208612.0
+              "costo": 8694968378.7194,
+              "unidades": 207154.0
             }
           },
           "Q2": {
             "TOTAL": {
-              "costo": 20287670500.0,
-              "unidades": 489831.0
+              "costo": 18172747714.5849,
+              "unidades": 452633.0
             },
             "ICONICO": {
-              "costo": 7297462500.0,
-              "unidades": 194599.0
+              "costo": 6659083443.924898,
+              "unidades": 182317.0
             },
             "MODA": {
-              "costo": 12990208000.0,
-              "unidades": 295232.0
+              "costo": 11513664270.660002,
+              "unidades": 270316.0
             }
           },
           "Q3": {
             "TOTAL": {
-              "costo": 24115045273.685146,
-              "unidades": 457207.0
+              "costo": 15793829092.000103,
+              "unidades": 355861.0
             },
             "ICONICO": {
-              "costo": 7346371911.665982,
-              "unidades": 187318.0
+              "costo": 4280164821.340101,
+              "unidades": 117481.0
             },
             "MODA": {
-              "costo": 16768673362.019163,
-              "unidades": 269889.0
+              "costo": 11513664270.660002,
+              "unidades": 238380.0
             }
           },
           "Q4": {
             "TOTAL": {
-              "costo": 24115045273.685146,
-              "unidades": 540277.0
+              "costo": 24044359695.42119,
+              "unidades": 539595.0
             },
             "ICONICO": {
-              "costo": 7346371911.665982,
-              "unidades": 195297.0
+              "costo": 7474831949.85571,
+              "unidades": 198712.0
             },
             "MODA": {
-              "costo": 16768673362.019163,
-              "unidades": 344980.0
+              "costo": 16569527745.565477,
+              "unidades": 340883.0
             }
           }
         },
         "2027": {
           "Q1": {
             "TOTAL": {
-              "costo": 11482724036.752884,
-              "unidades": 247698.0
+              "costo": 11267113840.351873,
+              "unidades": 243000.0
             },
             "ICONICO": {
-              "costo": 2456702622.0045924,
-              "unidades": 64450.0
+              "costo": 2402651352.524336,
+              "unidades": 63032.0
             },
             "MODA": {
-              "costo": 9026021414.748291,
-              "unidades": 183248.0
+              "costo": 8864462487.827538,
+              "unidades": 179968.0
             }
           },
           "Q2": {
             "TOTAL": {
-              "costo": 18366230685.224625,
-              "unidades": 359367.0
+              "costo": 18884780197.17065,
+              "unidades": 370567.0
             },
             "ICONICO": {
-              "costo": 2481529668.34415,
-              "unidades": 60360.0
+              "costo": 2743167421.9780498,
+              "unidades": 66724.0
             },
             "MODA": {
-              "costo": 15884701016.880476,
-              "unidades": 299007.0
+              "costo": 16141612775.192602,
+              "unidades": 303843.0
             }
           },
           "Q3": {
             "TOTAL": {
-              "costo": 0,
-              "unidades": 300500.0
+              "costo": 17583674373.424744,
+              "unidades": 337300.0
             },
             "ICONICO": {
-              "costo": 0.0,
-              "unidades": 80975.0
+              "costo": 3912954793.0459538,
+              "unidades": 91071.0
             },
             "MODA": {
-              "costo": 0.0,
-              "unidades": 219525.0
+              "costo": 13670719580.378788,
+              "unidades": 246229.0
             }
           },
           "Q4": {
@@ -254,52 +254,52 @@
       "ppto": {
         "2025": {
           "Q1": {
-            "costo": 18460704595.51137,
-            "unidades": 240498.0
+            "costo": 18460707303.061398,
+            "unidades": 240794.0
           },
           "Q2": {
-            "costo": 25787422025.765697,
-            "unidades": 338870.0
+            "costo": 25809322365.76571,
+            "unidades": 340274.0
           },
           "Q3": {
-            "costo": 27082415468.17318,
-            "unidades": 374039.0
+            "costo": 27108392161.1732,
+            "unidades": 374646.0
           },
           "Q4": {
-            "costo": 62929912192.55814,
-            "unidades": 857760.0
+            "costo": 63233983887.558105,
+            "unidades": 861545.0
           }
         },
         "2026": {
           "Q1": {
-            "costo": 21941562282.355663,
-            "unidades": 279419.0
+            "costo": 22009855318.355606,
+            "unidades": 281160.0
           },
           "Q2": {
-            "costo": 30064390102.69234,
-            "unidades": 365290.0
+            "costo": 29932329835.5648,
+            "unidades": 365285.0
           },
           "Q3": {
-            "costo": 30953000000.0,
-            "unidades": 358806.0
+            "costo": 28398679047.23778,
+            "unidades": 339940.0
           },
           "Q4": {
-            "costo": 71391542861.11366,
-            "unidades": 809855.0
+            "costo": 63001238900.7175,
+            "unidades": 783896.2
           }
         },
         "2027": {
           "Q1": {
-            "costo": 25755920784.81875,
-            "unidades": 275267.0
+            "costo": 25770368697.560745,
+            "unidades": 275510.0
           },
           "Q2": {
-            "costo": 35384964089.15552,
-            "unidades": 381244.0
+            "costo": 34738066036.91794,
+            "unidades": 374253.0
           },
           "Q3": {
-            "costo": null,
-            "unidades": null
+            "costo": 32616289379.81919,
+            "unidades": 357555.0
           },
           "Q4": {
             "costo": null,
@@ -315,8 +315,8 @@
       "corte": {
         "fecha": "2026-11-05",
         "estado": "ok",
-        "detalle": "Corte con 26 días",
-        "dias": 26
+        "detalle": "Corte con 27 días",
+        "dias": 27
       },
       "moneda": "COP",
       "segmentos": [
@@ -612,8 +612,8 @@
       "corte": {
         "fecha": "2026-10-22",
         "estado": "desactualizada",
-        "detalle": "Corte con 40 días (límite 30)",
-        "dias": 40
+        "detalle": "Corte con 41 días (límite 30)",
+        "dias": 41
       },
       "moneda": "USD",
       "segmentos": [
@@ -909,8 +909,8 @@
       "corte": {
         "fecha": "2026-11-11",
         "estado": "ok",
-        "detalle": "Corte con 20 días",
-        "dias": 20
+        "detalle": "Corte con 21 días",
+        "dias": 21
       },
       "moneda": "COP",
       "segmentos": [
@@ -1108,8 +1108,8 @@
       "corte": {
         "fecha": "2026-10-21",
         "estado": "desactualizada",
-        "detalle": "Corte con 41 días (límite 30)",
-        "dias": 41
+        "detalle": "Corte con 42 días (límite 30)",
+        "dias": 42
       },
       "moneda": "USD",
       "segmentos": [
@@ -1405,8 +1405,8 @@
       "corte": {
         "fecha": "2026-10-20",
         "estado": "desactualizada",
-        "detalle": "Corte con 42 días (límite 30)",
-        "dias": 42
+        "detalle": "Corte con 43 días (límite 30)",
+        "dias": 43
       },
       "moneda": "COP",
       "segmentos": [
@@ -1653,8 +1653,8 @@
       "corte": {
         "fecha": "2026-11-05",
         "estado": "ok",
-        "detalle": "Corte con 26 días",
-        "dias": 26
+        "detalle": "Corte con 27 días",
+        "dias": 27
       },
       "moneda": "COP",
       "segmentos": [
