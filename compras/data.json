@@ -9,8 +9,8 @@
       "2027"
     ],
     "anioActivo": "2026",
-    "generado": "2026-12-02 09:44",
-    "fuenteModificada": "2026-12-02 09:42",
+    "generado": "2026-12-14 11:56",
+    "fuenteModificada": "2026-12-02 11:45",
     "totalMarcas": 7,
     "monedas": [
       "COP",
@@ -67,8 +67,8 @@
       "corte": {
         "fecha": "2026-12-02",
         "estado": "ok",
-        "detalle": "Corte con 0 días",
-        "dias": 0
+        "detalle": "Corte con 12 días",
+        "dias": 12
       },
       "moneda": "COP",
       "segmentos": [
@@ -313,10 +313,10 @@
       "estado": "completo",
       "diligenciado": null,
       "corte": {
-        "fecha": "2026-11-05",
+        "fecha": "2026-12-01",
         "estado": "ok",
-        "detalle": "Corte con 27 días",
-        "dias": 27
+        "detalle": "Corte con 13 días",
+        "dias": 13
       },
       "moneda": "COP",
       "segmentos": [
@@ -438,16 +438,16 @@
           },
           "Q3": {
             "TOTAL": {
-              "costo": 27368961494.0,
-              "unidades": 498819.0
+              "costo": 27818272663.0,
+              "unidades": 512529.0
             },
             "BASICO": {
               "costo": 2514545192.0,
               "unidades": 45558.0
             },
             "COLECCIÓN": {
-              "costo": 21870355873.0,
-              "unidades": 395491.0
+              "costo": 22319667042.0,
+              "unidades": 409201.0
             },
             "ELEMENT": {
               "costo": 2984060429.0,
@@ -456,94 +456,94 @@
           },
           "Q4": {
             "TOTAL": {
-              "costo": 17896083010.0,
-              "unidades": 324353.0
+              "costo": 22395355367.0,
+              "unidades": 404984.0
             },
             "BASICO": {
-              "costo": 2602300610.0,
-              "unidades": 48469.0
+              "costo": 2316809767.0,
+              "unidades": 42232.0
             },
             "COLECCIÓN": {
-              "costo": 13762612400.0,
-              "unidades": 247529.0
+              "costo": 17025331600.0,
+              "unidades": 306211.0
             },
             "ELEMENT": {
-              "costo": 1531170000.0,
-              "unidades": 28355.0
+              "costo": 3053214000.0,
+              "unidades": 56541.0
             }
           }
         },
         "2027": {
           "Q1": {
             "TOTAL": {
-              "costo": 12278790500.0,
-              "unidades": 229905.0
+              "costo": 10173554000.0,
+              "unidades": 190388.0
             },
             "BASICO": {
-              "costo": 1378106500.0,
-              "unidades": 25759.0
+              "costo": 871515000.0,
+              "unidades": 16290.0
             },
             "COLECCIÓN": {
-              "costo": 9123084000.0,
-              "unidades": 168946.0
+              "costo": 7869960000.0,
+              "unidades": 145740.0
             },
             "ELEMENT": {
-              "costo": 1777600000.0,
-              "unidades": 35200.0
+              "costo": 1432079000.0,
+              "unidades": 28358.0
             }
           },
           "Q2": {
             "TOTAL": {
-              "costo": 21088111000.0,
-              "unidades": 393189.0
+              "costo": 21665064000.0,
+              "unidades": 405366.0
             },
             "BASICO": {
-              "costo": 1029875000.0,
-              "unidades": 19250.0
+              "costo": 2097200000.0,
+              "unidades": 39200.0
             },
             "COLECCIÓN": {
-              "costo": 18118026000.0,
-              "unidades": 335519.0
+              "costo": 16608564000.0,
+              "unidades": 307566.0
             },
             "ELEMENT": {
-              "costo": 1940210000.0,
-              "unidades": 38420.0
+              "costo": 2959300000.0,
+              "unidades": 58600.0
             }
           },
           "Q3": {
             "TOTAL": {
-              "costo": null,
-              "unidades": null
+              "costo": 26331094600.0,
+              "unidades": 488206.0
             },
             "BASICO": {
-              "costo": null,
-              "unidades": null
+              "costo": 2419805000.0,
+              "unidades": 45230.0
             },
             "COLECCIÓN": {
-              "costo": null,
-              "unidades": null
+              "costo": 20692089600.0,
+              "unidades": 378976.0
             },
             "ELEMENT": {
-              "costo": null,
-              "unidades": null
+              "costo": 3219200000.0,
+              "unidades": 64000.0
             }
           },
           "Q4": {
             "TOTAL": {
-              "costo": null,
-              "unidades": null
+              "costo": 28582000000.0,
+              "unidades": 520000.0
             },
             "BASICO": {
-              "costo": null,
-              "unidades": null
+              "costo": 2452500000.0,
+              "unidades": 45000.0
             },
             "COLECCIÓN": {
-              "costo": null,
-              "unidades": null
+              "costo": 21684000000.0,
+              "unidades": 390000.0
             },
             "ELEMENT": {
-              "costo": null,
-              "unidades": null
+              "costo": 4445500000.0,
+              "unidades": 85000.0
             }
           }
         }
@@ -581,26 +581,26 @@
             "unidades": 491015.0
           },
           "Q4": {
-            "costo": 67361701668.3188,
-            "unidades": 566189.9448366036
+            "costo": 65123069394.0,
+            "unidades": 543657.0
           }
         },
         "2027": {
           "Q1": {
-            "costo": 43426136072.7041,
-            "unidades": 367535.0
+            "costo": 43426093118.0,
+            "unidades": 347190.0
           },
           "Q2": {
-            "costo": 49745536999.0,
-            "unidades": 412213.0
+            "costo": 49455762788.0,
+            "unidades": 374730.0
           },
           "Q3": {
-            "costo": 64763667102.0,
-            "unidades": 551307.0
+            "costo": 64763279117.0,
+            "unidades": 491015.0
           },
           "Q4": {
             "costo": 67328078168.0,
-            "unidades": 533830.0
+            "unidades": 552278.0
           }
         }
       }
@@ -612,8 +612,8 @@
       "corte": {
         "fecha": "2026-10-22",
         "estado": "desactualizada",
-        "detalle": "Corte con 41 días (límite 30)",
-        "dias": 41
+        "detalle": "Corte con 53 días (límite 30)",
+        "dias": 53
       },
       "moneda": "USD",
       "segmentos": [
@@ -909,8 +909,8 @@
       "corte": {
         "fecha": "2026-12-02",
         "estado": "ok",
-        "detalle": "Corte con 0 días",
-        "dias": 0
+        "detalle": "Corte con 12 días",
+        "dias": 12
       },
       "moneda": "COP",
       "segmentos": [
@@ -1108,8 +1108,8 @@
       "corte": {
         "fecha": "2026-10-21",
         "estado": "desactualizada",
-        "detalle": "Corte con 42 días (límite 30)",
-        "dias": 42
+        "detalle": "Corte con 54 días (límite 30)",
+        "dias": 54
       },
       "moneda": "USD",
       "segmentos": [
@@ -1405,8 +1405,8 @@
       "corte": {
         "fecha": "2026-10-20",
         "estado": "desactualizada",
-        "detalle": "Corte con 43 días (límite 30)",
-        "dias": 43
+        "detalle": "Corte con 55 días (límite 30)",
+        "dias": 55
       },
       "moneda": "COP",
       "segmentos": [
@@ -1651,10 +1651,10 @@
       "estado": "completo",
       "diligenciado": null,
       "corte": {
-        "fecha": "2026-11-05",
+        "fecha": "2026-12-01",
         "estado": "ok",
-        "detalle": "Corte con 27 días",
-        "dias": 27
+        "detalle": "Corte con 13 días",
+        "dias": 13
       },
       "moneda": "COP",
       "segmentos": [
@@ -1765,60 +1765,60 @@
           },
           "Q4": {
             "TOTAL": {
-              "costo": 1745172000.0,
-              "unidades": 30510.0
+              "costo": 2091475000.0,
+              "unidades": 33625.0
             },
             "ICONICO": {
               "costo": 0.0,
               "unidades": 0.0
             },
             "MODA": {
-              "costo": 1745172000.0,
-              "unidades": 30510.0
+              "costo": 2091475000.0,
+              "unidades": 33625.0
             }
           }
         },
         "2027": {
           "Q1": {
             "TOTAL": {
-              "costo": 1094659200.0,
-              "unidades": 19104.0
+              "costo": 1177744200.0,
+              "unidades": 20554.0
             },
             "ICONICO": {
               "costo": 0.0,
               "unidades": 0.0
             },
             "MODA": {
-              "costo": 1094659200.0,
-              "unidades": 19104.0
+              "costo": 1177744200.0,
+              "unidades": 20554.0
             }
           },
           "Q2": {
             "TOTAL": {
-              "costo": 1499254500.0,
-              "unidades": 26165.0
+              "costo": 1026701400.0,
+              "unidades": 17918.0
             },
             "ICONICO": {
               "costo": 0.0,
               "unidades": 0.0
             },
             "MODA": {
-              "costo": 1499254500.0,
-              "unidades": 26165.0
+              "costo": 1026701400.0,
+              "unidades": 17918.0
             }
           },
           "Q3": {
             "TOTAL": {
-              "costo": 1661700000.0,
-              "unidades": 29000.0
+              "costo": 1604400000.0,
+              "unidades": 28000.0
             },
             "ICONICO": {
               "costo": 0.0,
               "unidades": 0.0
             },
             "MODA": {
-              "costo": 1661700000.0,
-              "unidades": 29000.0
+              "costo": 1604400000.0,
+              "unidades": 28000.0
             }
           },
           "Q4": {
@@ -1870,26 +1870,26 @@
             "unidades": 19195.0
           },
           "Q4": {
-            "costo": 4385213235.0,
-            "unidades": 35140.0
+            "costo": 4177373286.0,
+            "unidades": 33215.0
           }
         },
         "2027": {
           "Q1": {
-            "costo": 3124505111.0,
-            "unidades": 23284.0
+            "costo": 3067424887.0,
+            "unidades": 23061.0
           },
           "Q2": {
-            "costo": 3246173901.0,
-            "unidades": 22718.0
+            "costo": 2976102316.0,
+            "unidades": 21220.0
           },
           "Q3": {
-            "costo": 3495143256.0,
-            "unidades": 24189.0
+            "costo": 3258404315.0,
+            "unidades": 23469.0
           },
           "Q4": {
-            "costo": 6045497109.0,
-            "unidades": 41931.0
+            "costo": 5952584528.0,
+            "unidades": 42358.0
           }
         }
       }
